@@ -6,45 +6,46 @@
 :root {
   --radius: 0.75rem;
 
-  /* GrowthOS AI, light mode */
-  --background: 220 33% 98%;
-  --foreground: 222 47% 8%;
+  /* GrowthOS AI, light mode — Stripe-inspired: soft off-white canvas,
+     white cards, dark navy text (not flat black), blurple primary. */
+  --background: 210 38% 97%;
+  --foreground: 215 45% 11%;
 
   --surface: 0 0% 100%;
-  --surface-2: 220 30% 96%;
-  --surface-border: 220 20% 90%;
+  --surface-2: 210 32% 95%;
+  --surface-border: 214 20% 90%;
 
-  --primary: 249 82% 65%;
+  --primary: 243 88% 63%;
   --primary-foreground: 0 0% 100%;
 
-  --growth: 168 74% 47%;
+  --growth: 168 74% 42%;
   --growth-foreground: 168 90% 12%;
 
-  --amber: 36 92% 55%;
-  --danger: 355 82% 63%;
+  --amber: 36 92% 50%;
+  --danger: 355 78% 56%;
 
-  --muted: 220 15% 45%;
-  --muted-2: 220 14% 92%;
+  --muted: 215 16% 46%;
+  --muted-2: 212 18% 93%;
 
   --card: 0 0% 100%;
-  --card-foreground: 222 47% 8%;
+  --card-foreground: 215 45% 11%;
 
   --popover: 0 0% 100%;
-  --popover-foreground: 222 47% 8%;
+  --popover-foreground: 215 45% 11%;
 
-  --border: 220 20% 89%;
-  --input: 220 20% 89%;
-  --ring: 249 82% 65%;
+  --border: 214 20% 90%;
+  --input: 214 20% 90%;
+  --ring: 243 88% 63%;
 
-  --sidebar: 224 40% 99%;
-  --sidebar-foreground: 222 30% 20%;
-  --sidebar-border: 220 20% 90%;
+  --sidebar: 210 40% 98%;
+  --sidebar-foreground: 215 30% 22%;
+  --sidebar-border: 214 20% 91%;
 
-  --chart-1: 249 82% 65%;
-  --chart-2: 168 74% 47%;
-  --chart-3: 36 92% 55%;
-  --chart-4: 200 90% 55%;
-  --chart-5: 320 70% 60%;
+  --chart-1: 243 88% 63%;
+  --chart-2: 168 74% 42%;
+  --chart-3: 36 92% 50%;
+  --chart-4: 200 90% 50%;
+  --chart-5: 320 65% 55%;
 }
 
 .dark {
@@ -55,7 +56,7 @@
   --surface-2: 222 30% 12%;
   --surface-border: 222 24% 18%;
 
-  --primary: 249 90% 70%;
+  --primary: 243 90% 70%;
   --primary-foreground: 226 40% 6%;
 
   --growth: 168 74% 50%;
@@ -75,13 +76,13 @@
 
   --border: 222 24% 17%;
   --input: 222 24% 17%;
-  --ring: 249 90% 70%;
+  --ring: 243 90% 70%;
 
   --sidebar: 226 42% 5%;
   --sidebar-foreground: 220 30% 88%;
   --sidebar-border: 222 24% 15%;
 
-  --chart-1: 249 90% 72%;
+  --chart-1: 243 90% 72%;
   --chart-2: 168 74% 50%;
   --chart-3: 36 92% 58%;
   --chart-4: 200 90% 60%;
